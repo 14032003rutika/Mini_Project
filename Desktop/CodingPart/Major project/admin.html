@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login - EMI Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Admin Login</h1>
+    
+    <form id="admin-login-form">
+      <div class="form-group">
+        <label for="admin-username">Username:</label>
+        <input type="text" id="admin-username" placeholder="Enter admin username" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="admin-password">Password:</label>
+        <input type="password" id="admin-password" placeholder="Enter admin password" required>
+      </div>
+
+      <button type="submit" id="login-btn">Login</button>
+    </form>
+  </div>
+
+  <script>
+    document.getElementById('admin-login-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const username = document.getElementById('admin-username').value;
+      const password = document.getElementById('admin-password').value;
+
+      if (username === 'admin' && password === 'password') {
+        window.location.href = 'dashboard.html';
+      } else {
+        alert('Invalid Credentials');
+      }
+    });
+  </script>
+</body>
+</html>

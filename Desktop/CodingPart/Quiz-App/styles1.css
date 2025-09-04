@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fc;
+}
+
+.dashboard-container {
+    display: flex;
+}
+
+.sidebar {
+    background-color: #333;
+    color: #fff;
+    width: 250px;
+    padding: 20px;
+    text-align: center;
+}
+
+.sidebar .profile img {
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+}
+
+.sidebar h2 {
+    margin-top: 10px;
+}
+
+.sidebar nav ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.sidebar nav ul li {
+    margin: 10px 0;
+}
+
+.sidebar nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.sidebar nav ul li a:hover {
+    color: #f0c040;
+}
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    background-color: #fff;
+}
+
+.user-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.user-stats .stat {
+    text-align: center;
+}
+
+.user-stats .stat p {
+    font-size: 14px;
+    color: #777;
+}
+
+.user-stats .stat h3 {
+    font-size: 24px;
+    color: #333;
+}
+
+.recent-posts {
+    margin-bottom: 30px;
+}
+
+.recent-posts h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.recent-posts .post {
+    background-color: #f9f9f9;
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.recent-posts .post h3 {
+    font-size: 18px;
+    color: #333;
+}
+
+.recent-posts .post p {
+    font-size: 14px;
+    color: #555;
+}
+
+.post-action {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.post-action input {
+    width: 80%;
+    padding: 10px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.post-action button {
+    padding: 10px 20px;
+    background-color: #f0c040;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.post-action button:hover {
+    background-color: #e0b030;
+}

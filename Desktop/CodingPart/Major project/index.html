@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EMI Report Generator Portal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>EMI Report Generator Portal</h1>
+    <h2>Customer Account Creation</h2>
+    
+    <!-- Customer Details Form -->
+    <form id="customer-form">
+      <div class="form-group">
+        <label for="customer-name">Customer Name:</label>
+        <input type="text" id="customer-name" placeholder="Enter customer name" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="customer-email">Email:</label>
+        <input type="email" id="customer-email" placeholder="Enter customer email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="product-name">Product Name:</label>
+        <input type="text" id="product-name" placeholder="Enter product name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="product-price">Product Price (₹):</label>
+        <input type="number" id="product-price" placeholder="Enter product price" required>
+      </div>
+
+      <div class="form-group">
+        <label for="emi-months">Number of EMI Months:</label>
+        <input type="number" id="emi-months" placeholder="Enter number of months" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="interest-rate">Interest Rate (% per month):</label>
+        <input type="number" id="interest-rate" placeholder="Enter interest rate" required>
+      </div>
+
+      <button type="button" id="generate-btn">Generate EMI Report</button>
+    </form>
+
+    <!-- EMI Receipt -->
+    <div id="receipt-container">
+      <h2>EMI Receipt</h2>
+      <div id="receipt"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
